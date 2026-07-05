@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Webeffect - Strony WWW, SEO, Google Ads i Cyberochrona dla firm</title>
+    <meta name="description" content="Kompleksowe rozwiązania webowe i marketingowe dla firm. Projektowanie nowoczesnych stron internetowych UX/UI, pozycjonowanie SEO, Google Ads i cyberbezpieczeństwo. Zwiększ widoczność i zdobądź klientów.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://webeffect.pl/">
+    <meta property="og:title" content="Webeffect - Strony WWW, SEO, Google Ads i Cyberochrona">
+    <meta property="og:description" content="Kompleksowe rozwiązania webowe i marketingowe dla firm. Nowoczesne strony internetowe UX/UI, SEO + ADS oraz pełna opieka techniczna i cyberochrona stron.">
+    <meta property="og:image" content="assets/images/webeffect (1).png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 1. Header / Menu -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo" aria-label="Strona główna Webeffect">
+                <img src="assets/logo/webeffect-logo.webp" alt="Webeffect logo" class="logo-img">
+            </a>
+            
+            <nav class="nav" aria-label="Menu główne">
+                <ul class="nav-list">
+                    <li><a href="#o-nas" class="nav-link">O nas</a></li>
+                    <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                    <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#cyber-ochrona" class="nav-link">Cyberochrona</a></li>
+                    <li><a href="#seo" class="nav-link">SEO</a></li>
+                    <li><a href="#cennik" class="nav-link">Cennik / Pakiety</a></li>
+                    <li><a href="#kontakt" class="nav-btn">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" aria-label="Otwórz menu mobilne" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-overlay" aria-hidden="true">
+        <div class="mobile-nav-content">
+            <ul class="mobile-nav-list">
+                <li><a href="#o-nas" class="mobile-nav-link">O nas</a></li>
+                <li><a href="#uslugi" class="mobile-nav-link">Usługi</a></li>
+                <li><a href="#dlaczego-my" class="mobile-nav-link">Dlaczego my</a></li>
+                <li><a href="#portfolio" class="mobile-nav-link">Portfolio</a></li>
+                <li><a href="#cyber-ochrona" class="mobile-nav-link">Cyberochrona</a></li>
+                <li><a href="#seo" class="mobile-nav-link">SEO</a></li>
+                <li><a href="#cennik" class="mobile-nav-link">Cennik / Pakiety</a></li>
+                <li><a href="#kontakt" class="mobile-nav-btn">Kontakt</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 2. Hero Section -->
+    <section class="hero">
+        <!-- Interactive Tech grid background -->
+        <div class="hero-tech-bg">
+            <div class="grid-overlay"></div>
+            <div class="glow-points"></div>
+        </div>
+        <div class="container hero-wrapper">
+            <div class="hero-content reveal">
+                <div class="tagline">Nowoczesna Agencja Interaktywna</div>
+                <h1 class="hero-title">
+                    <span>STRONY WWW</span>
+                    <span>SEO + ADS</span>
+                    <span>CYBER OCHRONA</span>
+                    <span>DTP & DIGITAL</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Kompleksowe rozwiązania webowe i marketingowe dla firm, które chcą wyglądać profesjonalnie, działać szybciej i pozyskiwać klientów online.
+                </p>
+                <div class="hero-actions">
+                    <a href="#kontakt" class="btn btn-primary">Bezpłatna konsultacja</a>
+                    <a href="#uslugi" class="btn btn-secondary">Zobacz ofertę</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal delay-2">
+                <div class="tech-graphic">
+                    <div class="tech-glow"></div>
+                    <div class="window-frame">
+                        <div class="window-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="window-title">webeffect_panel.py</span>
+                        </div>
+                        <div class="window-body">
+                            <pre><code><span class="keyword">import</span> security, marketing, web_dev
+
+<span class="class">class</span> <span class="function">WebeffectAgency</span>:
+    <span class="keyword">def</span> <span class="function">__init__</span>(self):
+        self.standards = <span class="string">"UX/UI Premium"</span>
+        self.dns_speed = <span class="string">"Cloudflare CDN 🚀"</span>
+        self.waf_status = <span class="keyword">True</span>
+        
+    <span class="keyword">def</span> <span class="function">optimize_client_site</span>(self, url):
+        security.deploy_ssl(url)
+        marketing.setup_seo_and_ads(url)
+        <span class="keyword">return</span> <span class="string">"Traffic & Security Maximized!"</span></code></pre>
+                        </div>
+                    </div>
+                    <div class="graphic-widget shadow-1">
+                        <div class="widget-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="widget-details">
+                            <span class="widget-label">Cyber Shield</span>
+                            <span class="widget-value">WAF Active (100%)</span>
+                        </div>
+                    </div>
+                    <div class="graphic-widget shadow-2">
+                        <div class="widget-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <div class="widget-details">
+                            <span class="widget-label">SEO Visibility</span>
+                            <span class="widget-value">+280% organic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Sekcja „Kim jesteśmy i co robimy” -->
+    <section id="o-nas" class="about-section">
+        <div class="container about-wrapper">
+            <div class="about-content reveal">
+                <div class="section-tag">KIM JESTEŚMY & CO ROBIMY</div>
+                <h2 class="section-title dark-text">Łączymy technologię z kreatywnym designem</h2>
+                <p class="about-text dark-text">
+                    Jesteśmy zespołem specjalistów, którzy łączą wiedzę z zakresu projektowania stron internetowych, marketingu cyfrowego oraz identyfikacji wizualnej. Tworzymy nowoczesne i funkcjonalne strony WWW, prowadzimy skuteczne kampanie Google Ads, zajmujemy się pozycjonowaniem (SEO), czyli działaniami zwiększającymi widoczność Twojej strony w wyszukiwarce Google. Oferujemy również branding i projektowanie grafiki zarówno do internetu, jak i do materiałów drukowanych.
+                </p>
+                <p class="about-text dark-text">
+                    Pomagamy firmom budować profesjonalny wizerunek, zwiększać rozpoznawalność w sieci i przyciągać klientów dzięki spójnym, estetycznym i dobrze przemyślanym rozwiązaniom. Każdy projekt opieramy na analizie potrzeb, odpowiedniej strategii i wieloletnim doświadczeniu. Pracujemy kompleksowo od stworzenia logo, przez stronę internetową, po kampanie marketingowe i zabezpieczenia techniczne.
+                </p>
+            </div>
+            <div class="about-image reveal delay-2">
+                <div class="image-wrapper">
+                    <img src="assets/images/Tworzenie-stron-internetowych-dla-firm-Webeffect.avif" alt="Zespół projektowy Webeffect pracujący nad stronami internetowymi" class="about-img">
+                    <div class="image-overlay-card">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <span>100% dopasowane rozwiązania</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Sekcja „Nowoczesne usługi dla Twojej firmy” -->
+    <section id="uslugi" class="services-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="tagline">Nasza Oferta</div>
+                <h2 class="section-title">Nowoczesne usługi dla Twojej firmy</h2>
+                <p class="section-subtitle">Dostarczamy kompletny zestaw narzędzi, by Twoja firma rosła stabilnie i bezpiecznie w cyfrowym świecie.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1: Strony internetowe UX/UI -->
+                <div class="service-card reveal">
+                    <div class="card-icon-container">
+                        <img src="assets/icons/creative-icon-04.svg" alt="Ikona layoutu strony" class="service-svg-icon">
+                    </div>
+                    <h3 class="service-card-title">Strony internetowe UX/UI</h3>
+                    <p class="service-card-desc">Tworzymy responsywne strony www dopasowane do potrzeb Twoich klientów. Łączymy estetykę z najwyższą wygodą użytkowania.</p>
+                </div>
+                
+                <!-- Card 2: Pozycjonowanie SEO + ADS -->
+                <div class="service-card reveal">
+                    <div class="card-icon-container">
+                        <img src="assets/icons/creative-icon-06.svg" alt="Ikona globu na monitorze" class="service-svg-icon">
+                    </div>
+                    <h3 class="service-card-title">Pozycjonowanie (SEO + ADS)</h3>
+                    <p class="service-card-desc">Zwiększamy widoczność w Google dzięki precyzyjnej optymalizacji kodu oraz dynamicznym, skutecznym kampaniom.</p>
+                </div>
+                
+                <!-- Card 3: Kampanie Google Ads -->
+                <div class="service-card reveal">
+                    <div class="card-icon-container">
+                        <img src="assets/icons/creative-icon-01.svg" alt="Ikona kreatywności" class="service-svg-icon">
+                    </div>
+                    <h3 class="service-card-title">Kampanie Google Ads</h3>
+                    <p class="service-card-desc">Prowadzimy zoptymalizowane kampanie reklamowe PPC, które błyskawicznie docierają do grupy docelowej i realnie przyciągają klientów.</p>
+                </div>
+                
+                <!-- Card 4: Wizytówki Google -->
+                <div class="service-card reveal">
+                    <div class="card-icon-container">
+                        <img src="assets/icons/creative-icon-03.svg" alt="Ikona lokalizacji" class="service-svg-icon">
+                    </div>
+                    <h3 class="service-card-title">Wizytówki Google</h3>
+                    <p class="service-card-desc">Zakładamy i optymalizujemy wizytówki firm w profilach Google Business, by przyciągać lokalnych klientów poszukujących Twoich usług.</p>
+                </div>
+                
+                <!-- Card 5: Audyty GA4, ADS, WWW -->
+                <div class="service-card reveal">
+                    <div class="card-icon-container">
+                        <img src="assets/icons/creative-icon-08.svg" alt="Ikona komunikacji i analityki" class="service-svg-icon">
+                    </div>
+                    <h3 class="service-card-title">Audyty (GA4, ADS, WWW)</h3>
+                    <p class="service-card-desc">Dokładnie analizujemy skuteczność Twoich obecnych działań online, sprawdzamy ruch na stronie i wskazujemy obszary do poprawy.</p>
+                </div>
+                
+                <!-- Card 6: Zabezpieczanie i certyfikaty SSL -->
+                <div class="service-card reveal">
+                    <div class="card-icon-container">
+                        <img src="assets/icons/creative-icon-07.svg" alt="Ikona zabezpieczeń" class="service-svg-icon">
+                    </div>
+                    <h3 class="service-card-title">Zabezpieczanie & SSL</h3>
+                    <p class="service-card-desc">Chronimy Twoją stronę przed hakerami i dane przesyłane przez klientów dzięki wdrożeniu certyfikatu SSL oraz zapór bezpieczeństwa.</p>
+                </div>
+                
+                <!-- Card 7: Identyfikacja wizualna -->
+                <div class="service-card reveal">
+                    <div class="card-icon-container">
+                        <img src="assets/icons/creative-icon-02.svg" alt="Ikona typografii" class="service-svg-icon">
+                    </div>
+                    <h3 class="service-card-title">Identyfikacja Wizualna</h3>
+                    <p class="service-card-desc">Projektujemy unikalne logotypy, typografię i księgi znaku spójne z charakterem oraz wartościami Twojej marki.</p>
+                </div>
+                
+                <!-- Card 8: Grafika na papier i ekran -->
+                <div class="service-card reveal">
+                    <div class="card-icon-container">
+                        <img src="assets/icons/creative-icon-05.svg" alt="Ikona drukarki" class="service-svg-icon">
+                    </div>
+                    <h3 class="service-card-title">Grafika na Papier i Ekran</h3>
+                    <p class="service-card-desc">Tworzymy nowoczesne i przyciągające wzrok projekty graficzne do druku (DTP) oraz na potrzeby social media i marketingu internetowego.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Sekcja statystyk -->
+    <section id="dlaczego-my" class="stats-section">
+        <div class="container">
+            <h2 class="stats-heading reveal">Tworzymy skuteczne rozwiązania oparte na doświadczeniu, strategii i estetyce</h2>
+            
+            <div class="stats-grid">
+                <!-- Stat 1 -->
+                <div class="stat-card reveal">
+                    <div class="stat-circle">
+                        <span class="stat-num">2.0</span><span class="stat-symbol">s</span>
+                    </div>
+                    <div class="stat-info">
+                        <h3>20+ Użytkowników</h3>
+                        <p>wybiera strony szybkie. Większość klientów opuszcza witryny ładujące się dłużej niż 2-3 sekundy.</p>
+                    </div>
+                </div>
+                
+                <!-- Stat 2 -->
+                <div class="stat-card reveal delay-1">
+                    <div class="stat-circle">
+                        <span class="stat-num">90</span><span class="stat-symbol">%</span>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Ruchu zaczyna się</h3>
+                        <p>od wyszukiwań w wyszukiwarce. Brak obecności w Google oznacza utratę większości potencjalnych klientów.</p>
+                    </div>
+                </div>
+                
+                <!-- Stat 3 -->
+                <div class="stat-card reveal delay-2">
+                    <div class="stat-circle">
+                        <span class="stat-num">60</span><span class="stat-symbol">+</span>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Algorytmów</h3>
+                        <p>analizuje treści pod kątem dopasowania semantycznego, autorytetu domeny i optymalizacji mobilnej.</p>
+                    </div>
+                </div>
+                
+                <!-- Stat 4 -->
+                <div class="stat-card reveal delay-3">
+                    <div class="stat-circle">
+                        <span class="stat-num">80</span><span class="stat-symbol">%</span>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Odbiorców czyta</h3>
+                        <p>treści na ekranach telefonów komórkowych. Projektujemy z priorytetem Mobile-First.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Sekcja „Nasze realizacje” -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="tagline">NASZE REALIZACJE</div>
+                <h2 class="section-title">Zobacz, jak łączymy estetykę z funkcjonalnością w naszych projektach</h2>
+            </div>
+            
+            <!-- Filters -->
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all">Wszystkie</button>
+                <button class="filter-btn" data-filter="web">Strony WWW</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                
+                <!-- Project 1 (Web) -->
+                <div class="portfolio-item reveal" data-category="web">
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <img src="assets/images/Stworzenie-strony-internetowej-Kompletny-przewodnik-dla-firm.avif" alt="Projekt nowoczesnej strony WWW" class="project-img">
+                            <div class="project-hover-overlay">
+                                <span class="project-category">Strony WWW</span>
+                                <h3 class="project-title">Witryna korporacyjna</h3>
+                                <p class="project-desc">W pełni responsywna, zoptymalizowana pod SEO, nowoczesny design.</p>
+                                <a href="#kontakt" class="project-link-btn">Zapytaj o podobny projekt</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 (Design) -->
+                <div class="portfolio-item reveal" data-category="design">
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <img src="assets/images/Wizytowka-Front-Back.avif" alt="Projekt wizytówki dwustronnej" class="project-img">
+                            <div class="project-hover-overlay">
+                                <span class="project-category">Design</span>
+                                <h3 class="project-title">Identyfikacja Wizualna & Wizytówki</h3>
+                                <p class="project-desc">Spójny branding, nowoczesna typografia, profesjonalne przygotowanie do druku.</p>
+                                <a href="#kontakt" class="project-link-btn">Zapytaj o podobny projekt</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 (Web) -->
+                <div class="portfolio-item reveal" data-category="web">
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <img src="assets/images/Budowa-stron-internetowych-Przewodnik-po-tworzeniu-WWW.avif" alt="Budowa nowoczesnych stron WWW WordPress" class="project-img">
+                            <div class="project-hover-overlay">
+                                <span class="project-category">Strony WWW</span>
+                                <h3 class="project-title">Dedykowany portal WordPress</h3>
+                                <p class="project-desc">System zarządzania treścią dopasowany do celów biznesowych i wygody edycji.</p>
+                                <a href="#kontakt" class="project-link-btn">Zapytaj o podobny projekt</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 (Design) -->
+                <div class="portfolio-item reveal" data-category="design">
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <img src="assets/images/Teczka-A4.webp" alt="Projekt teczki reklamowej A4" class="project-img">
+                            <div class="project-hover-overlay">
+                                <span class="project-category">Design</span>
+                                <h3 class="project-title">Materiały Firmowe & DTP</h3>
+                                <p class="project-desc">Projekt teczki firmowej i folderu reklamowego zgodny z księgą znaku.</p>
+                                <a href="#kontakt" class="project-link-btn">Zapytaj o podobny projekt</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Realizacje details (WordPress and Design Descriptions) -->
+            <div class="realizacje-info-cards reveal">
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <i class="fa-brands fa-wordpress"></i>
+                        <h3>Jak projektujemy strony internetowe?</h3>
+                    </div>
+                    <p>
+                        Tworzymy nowoczesne strony internetowe oparte na WordPress, czyli systemie, który umożliwia łatwą obsługę i rozwój strony w przyszłości. Nasze projekty are w pełni responsywne, co oznacza że dopasowują się do każdego ekranu i wyglądają profesjonalnie na komputerze, tablecie i telefonie.
+                    </p>
+                    <p>
+                        Dbamy o wygląd i funkcjonalność, projektując strony zgodnie z zasadami UX (wygoda użytkownika) oraz UI (estetyka i czytelność). Każda strona jest przygotowana z myślą o SEO, dzięki czemu łatwiej ją znaleźć w Google i dotrzeć do klientów. Zapewniamy pełną opiekę techniczną, regularne aktualizacje, gwarancję prawidłowego działania strony oraz zaawansowane zabezpieczenia, które chronią witrynę przed atakami, wirusami i nieprzewidzianymi awariami.
+                    </p>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <i class="fa-solid fa-palette"></i>
+                        <h3>Nasze podejście do projektowania graficznego</h3>
+                    </div>
+                    <p>
+                        Tworzymy profesjonalne projekty graficzne do druku i internetu, takie jak foldery reklamowe, wizytówki, logotypy czy identyfikacja wizualna. Dbamy o nowoczesny design i spójność estetyczną z wizerunkiem Twojej marki. Każdy projekt jest dopracowany pod względem kompozycji, kolorystyki i przeznaczenia.
+                    </p>
+                    <p>
+                        Nasze grafiki wyróżniają się jakością i przyciągają uwagę zarówno online, jak i offline. Dzięki doświadczeniu i kreatywności tworzymy materiały, które wspierają sprzedaż i budują rozpoznawalność firmy. Od pomysłu do druku – kompleksowo wspieramy Twój biznes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Sekcja „Bezpieczeństwo i optymalizacja web” -->
+    <section id="cyber-ochrona" class="security-section">
+        <div class="security-glow"></div>
+        <div class="container security-wrapper">
+            <div class="security-content reveal">
+                <div class="section-tag">BEZPIECZEŃSTWO I OPTYMALIZACJA WEB</div>
+                <h2 class="section-title">Chronimy Twoją stronę przed atakami i przyspieszamy jej działanie</h2>
+                
+                <div class="security-lead">
+                    <p>Zadbamy o to, aby Twoja strona była w pełni bezpieczna i działała bez zakłóceń każdego dnia. Chronimy ją przed atakami, które mogą ją spowolnić, zablokować lub całkowicie unieruchomić. Takie ataki nazywa się DDoS, czyli przeciążeniem strony sztucznym ruchem z wielu komputerów naraz.</p>
+                    <p>Wdrażamy zaawansowane zabezpieczenia, które blokują podejrzane połączenia i chronią Twoją witrynę przed włamaniami i wirusami. Zakładamy certyfikat SSL, który szyfruje dane Twoich klientów i zapewnia im bezpieczeństwo podczas korzystania ze strony. Ukrywamy także prawdziwy adres serwera, co utrudnia wszelkie próby ataku od zewnętrznych źródeł.</p>
+                </div>
+                
+                <!-- Benefit List -->
+                <div class="security-benefits-grid">
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🌐</span>
+                        <div>
+                            <h4>Ochrona przed atakami DDoS</h4>
+                            <p>Zabezpieczenie przed nadmiernym ruchem, który mógłby unieruchomić stronę (tzw. ataki DDoS).</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🛑</span>
+                        <div>
+                            <h4>Ograniczanie liczby wejść z jednego IP</h4>
+                            <p>Jeżeli ktoś próbuje przeciążyć stronę, system automatycznie go spowolni lub zablokuje.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🛡️</span>
+                        <div>
+                            <h4>Zapobieganie włamaniom (WAF)</h4>
+                            <p>Specjalna zapora (WAF czyli „strażnik bezpieczeństwa”) chroni przed najczęściej spotykanymi lukami.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🤖</span>
+                        <div>
+                            <h4>Blokada robotów</h4>
+                            <p>System rozpoznaje i zatrzymuje typowe „boty” (automatyczne programy), które mogą szkodzić stronie.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🔒</span>
+                        <div>
+                            <h4>Certyfikat bezpieczeństwa SSL</h4>
+                            <p>Zapewnia, że strona działa na bezpiecznym połączeniu (https), co zwiększa zaufanie użytkowników.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-icon">⚡</span>
+                        <div>
+                            <h4>Szybki system DNS</h4>
+                            <p>Dzięki niemu strona działa stabilnie i bez problemów technicznych.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🚀</span>
+                        <div>
+                            <h4>Przyspieszenie strony (CDN)</h4>
+                            <p>Przyspieszenie działania strony dzięki sieci serwerów na całym świecie (CDN).</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-icon">📈</span>
+                        <div>
+                            <h4>Stały monitoring i aktualizacje</h4>
+                            <p>Otrzymujesz od nas pełną opiekę techniczną oraz gwarancję działania strony internetowej.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="#kontakt" class="btn btn-primary security-btn">Oferta dla klienta</a>
+            </div>
+            
+            <div class="security-visual reveal delay-2">
+                <div class="cyber-shield-container">
+                    <img src="assets/images/SSL.webp" alt="Grafika przedstawiająca cyberbezpieczeństwo - certyfikaty SSL i tarcza ochronna Webeffect" class="security-img">
+                    <div class="shield-pulse"></div>
+                    <div class="security-status-badge">
+                        <span class="status-indicator-dot"></span>
+                        <span>Strona chroniona: 100% OK</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Sekcja SEO -->
+    <section id="seo" class="seo-section">
+        <!-- Watermark/Typography elements in background -->
+        <div class="seo-watermarks">
+            <span class="watermark wt-1">SEO</span>
+            <span class="watermark wt-2">GOOGLE</span>
+            <span class="watermark wt-3">ADS</span>
+            <span class="watermark wt-4">RANKING</span>
+            <span class="watermark wt-5">WIDOCZNOŚĆ</span>
+        </div>
+        
+        <div class="container seo-wrapper">
+            <div class="seo-text-content reveal">
+                <div class="section-tag dark-tag">SEO & KAMPANIE REKLAMOWE</div>
+                <h2 class="section-title dark-text">Skuteczne pozycjonowanie strony WWW i kampanie Ads</h2>
+                <p class="section-subtitle dark-text">Zwiększamy widoczność Twojego biznesu tam, gdzie klienci szukają Twoich usług.</p>
+                
+                <div class="seo-blocks">
+                    <div class="seo-block">
+                        <h3 class="dark-text"><i class="fa-solid fa-circle-question"></i> Dlaczego sama strona internetowa to za mało?</h3>
+                        <p class="dark-text">Nawet najpiękniejsza strona www nie przyniesie zysków, jeśli nikt na nią nie trafi. Strona to wirtualne biuro – aby klienci do niego weszli, muszą najpierw znać adres lub trafić na niego w wynikach wyszukiwania. Bez SEO i kampanii marketingowych Twoja strona jest niewidoczna wśród tysięcy konkurentów.</p>
+                    </div>
+                    
+                    <div class="seo-block">
+                        <h3 class="dark-text"><i class="fa-solid fa-arrows-spin"></i> Dlaczego warto połączyć SEO z Google Ads?</h3>
+                        <p class="dark-text">Pozycjonowanie SEO to proces długofalowy, który buduje stały, darmowy ruch organiczny. Kampanie Google Ads działają natychmiast – Twoja reklama pojawia się na samej górze wyników od razu po uruchomieniu budżetu. Połączenie obu metod pozwala zdominować wyniki wyszukiwania i zdobywać klientów „tu i teraz”, jednocześnie budując pozycję lidera w przyszłości.</p>
+                    </div>
+                    
+                    <div class="seo-block">
+                        <h3 class="dark-text"><i class="fa-solid fa-gears"></i> Dlaczego potrzebna jest optymalizacja techniczna?</h3>
+                        <p class="dark-text">Google ocenia strony nie tylko po treściach, ale przede wszystkim pod kątem technicznym: szybkości ładowania, responsywności (mobile), braku błędów w kodzie oraz certyfikatu SSL. Optymalizacja techniczna sprawia, że roboty Google łatwiej indeksują stronę, a użytkownicy chętniej na niej zostają ze względu na komfort i bezpieczeństwo.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="seo-visual-content reveal delay-2">
+                <div class="seo-card">
+                    <div class="seo-card-header">
+                        <i class="fa-brands fa-google"></i>
+                        <span>Wyniki Wyszukiwania Google</span>
+                    </div>
+                    <div class="seo-card-body">
+                        <div class="google-ad-result">
+                            <span class="ad-tag">Sponsorowane</span>
+                            <h4>Webeffect - Skuteczne Strony WWW i Marketing</h4>
+                            <p class="google-url">https://webeffect.pl/oferta</p>
+                            <p class="google-snippet">Zbudujemy dla Ciebie nowoczesną stronę internetową, zoptymalizujemy ją pod kątem SEO i uruchomimy kampanię Google Ads. Sprawdź!</p>
+                        </div>
+                        <div class="google-organic-result">
+                            <h4>Tworzenie stron internetowych Warszawa - Webeffect</h4>
+                            <p class="google-url">https://webeffect.pl/</p>
+                            <p class="google-snippet">Projektowanie nowoczesnych stron internetowych UX/UI. Skuteczne pozycjonowanie stron WWW. Sprawdź nasze realizacje i cennik.</p>
+                            <div class="stars"><i class="fa-solid fa-star"></i> 5.0 (48 opinii)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Sekcja cennika / pakietów -->
+    <section id="cennik" class="pricing-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="tagline">ELASTYCZNE PAKIETY</div>
+                <h2 class="section-title">Dopasowany cennik i przejrzyste pakiety usług</h2>
+                <p class="section-subtitle">Wybierz zakres usług optymalny dla wielkości i celów Twojego biznesu.</p>
+            </div>
+            
+            <!-- Category Tabs Selector -->
+            <div class="pricing-tabs reveal">
+                <button class="pricing-tab-btn active" data-category="web-wordpress">Strony WordPress</button>
+                <button class="pricing-tab-btn" data-category="eshop">Sklepy WooCommerce</button>
+                <button class="pricing-tab-btn" data-category="seo-ads">SEO & Google Ads</button>
+                <button class="pricing-tab-btn" data-category="support">Opieka Techniczna</button>
+            </div>
+            
+            <!-- Pricing Grid -->
+            <div class="pricing-grid">
+                
+                <!-- Category 1: Strony WordPress -->
+                <div class="pricing-category-group active" id="web-wordpress">
+                    <!-- Package: Basic -->
+                    <div class="pricing-card reveal">
+                        <div class="pricing-header">
+                            <h3 class="pkg-name">Basic</h3>
+                            <div class="pkg-price">od 1 900 <span>PLN</span></div>
+                            <p class="pkg-desc">Prosta wizytówka internetowa One-Page dla małych lokalnych firm.</p>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-check"></i> Układ typu One-Page</li>
+                            <li><i class="fa-solid fa-check"></i> Responsywny design (UX/UI)</li>
+                            <li><i class="fa-solid fa-check"></i> Podstawowa optymalizacja SEO</li>
+                            <li><i class="fa-solid fa-check"></i> Integracja z social media</li>
+                            <li><i class="fa-solid fa-check"></i> Certyfikat SSL (wdrożenie)</li>
+                            <li class="disabled"><i class="fa-solid fa-xmark"></i> Dedykowany projekt graficzny</li>
+                            <li class="disabled"><i class="fa-solid fa-xmark"></i> System blogowy / Aktualności</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#kontakt" class="btn btn-secondary pkg-btn">Zapytaj o pakiet</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Package: Standard (Recommended) -->
+                    <div class="pricing-card recommended reveal">
+                        <div class="recommended-badge">Najpopularniejszy</div>
+                        <div class="pricing-header">
+                            <h3 class="pkg-name">Standard</h3>
+                            <div class="pkg-price">od 3 200 <span>PLN</span></div>
+                            <p class="pkg-desc">Kompletna strona firmowa z wieloma podstronami i panelem edycji.</p>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-check"></i> Do 5 podstron</li>
+                            <li><i class="fa-solid fa-check"></i> Dedykowane sekcje UX/UI</li>
+                            <li><i class="fa-solid fa-check"></i> System CMS WordPress (edycja treści)</li>
+                            <li><i class="fa-solid fa-check"></i> Optymalizacja SEO pod słowa kluczowe</li>
+                            <li><i class="fa-solid fa-check"></i> Integracja z mapą Google i formularzem</li>
+                            <li><i class="fa-solid fa-check"></i> Certyfikat SSL + Podstawowy WAF</li>
+                            <li class="disabled"><i class="fa-solid fa-xmark"></i> Integracja z CRM / Newsletterem</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#kontakt" class="btn btn-primary pkg-btn">Zapytaj o pakiet</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Package: Business -->
+                    <div class="pricing-card reveal">
+                        <div class="pricing-header">
+                            <h3 class="pkg-name">Business</h3>
+                            <div class="pkg-price">od 4 900 <span>PLN</span></div>
+                            <p class="pkg-desc">Rozbudowany serwis korporacyjny dla dynamicznie rozwijających się marek.</p>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-check"></i> Nielimitowane podstrony</li>
+                            <li><i class="fa-solid fa-check"></i> Dedykowany, unikalny projekt UX/UI</li>
+                            <li><i class="fa-solid fa-check"></i> Pełny CMS WordPress + system blogowy</li>
+                            <li><i class="fa-solid fa-check"></i> Zaawansowana optymalizacja SEO</li>
+                            <li><i class="fa-solid fa-check"></i> Integracja z CRM / newsletterem</li>
+                            <li><i class="fa-solid fa-check"></i> Ochrona DDoS i Cloudflare CDN</li>
+                            <li><i class="fa-solid fa-check"></i> 3 miesiące wsparcia technicznego</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#kontakt" class="btn btn-secondary pkg-btn">Zapytaj o pakiet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 2: Sklepy WooCommerce -->
+                <div class="pricing-category-group" id="eshop">
+                    <!-- Package: Standard Shop -->
+                    <div class="pricing-card recommended">
+                        <div class="recommended-badge">Rekomendowany</div>
+                        <div class="pricing-header">
+                            <h3 class="pkg-name">E-Commerce Standard</h3>
+                            <div class="pkg-price">od 5 500 <span>PLN</span></div>
+                            <p class="pkg-desc">W pełni funkcjonalny sklep internetowy oparty o system WooCommerce.</p>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-check"></i> System WooCommerce WordPress</li>
+                            <li><i class="fa-solid fa-check"></i> Integracja płatności (Przelewy24 / PayU / Stripe)</li>
+                            <li><i class="fa-solid fa-check"></i> Integracja z kurierami (InPost / Apaczka / DPD)</li>
+                            <li><i class="fa-solid fa-check"></i> Konfiguracja podstawowych produktów</li>
+                            <li><i class="fa-solid fa-check"></i> Certyfikat SSL i zaawansowana cyberochrona</li>
+                            <li><i class="fa-solid fa-check"></i> Panel zarządzania zamówieniami dla administratora</li>
+                            <li><i class="fa-solid fa-check"></i> Szkolenie z obsługi sklepu</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#kontakt" class="btn btn-primary pkg-btn">Zapytaj o pakiet</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Package: VIP Custom Shop -->
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3 class="pkg-name">E-Commerce VIP</h3>
+                            <div class="pkg-price">Wycena <span>indywidualna</span></div>
+                            <p class="pkg-desc">Dedykowane rozwiązania e-commerce z integracjami ERP, Allegro, hurtowniami.</p>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-check"></i> Unikalny layout UX/UI dostosowany pod konwersję</li>
+                            <li><i class="fa-solid fa-check"></i> Dwukierunkowa integracja z systemami ERP (Subiekt, Comarch)</li>
+                            <li><i class="fa-solid fa-check"></i> Synchronizacja z hurtowniami XML / API (Dropshipping)</li>
+                            <li><i class="fa-solid fa-check"></i> Integracja z Baselinker, Allegro, Amazon</li>
+                            <li><i class="fa-solid fa-check"></i> Dedykowany, szybki hosting i konfiguracja CDN</li>
+                            <li><i class="fa-solid fa-check"></i> Optymalizacja szybkości (Core Web Vitals)</li>
+                            <li><i class="fa-solid fa-check"></i> Indywidualny pakiet wsparcia SLA 24/7</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#kontakt" class="btn btn-secondary pkg-btn">Zapytaj o pakiet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 3: SEO & Google Ads -->
+                <div class="pricing-category-group" id="seo-ads">
+                    <!-- Package: Ads Basic -->
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3 class="pkg-name">Ads & Local SEO</h3>
+                            <div class="pkg-price">od 1 200 <span>PLN / mc</span></div>
+                            <p class="pkg-desc">Lokalne pozycjonowanie i optymalny budżet kampanii Google Ads.</p>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-check"></i> Prowadzenie kampanii Google Ads (Search)</li>
+                            <li><i class="fa-solid fa-check"></i> Optymalizacja wizytówki Google Business</li>
+                            <li><i class="fa-solid fa-check"></i> Dobór lokalnych słów kluczowych</li>
+                            <li><i class="fa-solid fa-check"></i> Miesięczny raport z wyników i ruchu</li>
+                            <li><i class="fa-solid fa-check"></i> Konfiguracja Google Analytics 4 (GA4)</li>
+                            <li class="disabled"><i class="fa-solid fa-xmark"></i> Pozycjonowanie ogólnopolskie</li>
+                            <li class="disabled"><i class="fa-solid fa-xmark"></i> Link building z serwisów premium</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#kontakt" class="btn btn-secondary pkg-btn">Zapytaj o pakiet</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Package: SEO Business -->
+                    <div class="pricing-card recommended">
+                        <div class="recommended-badge">Najlepszy Wybór</div>
+                        <div class="pricing-header">
+                            <h3 class="pkg-name">SEO & Ads Premium</h3>
+                            <div class="pkg-price">od 2 500 <span>PLN / mc</span></div>
+                            <p class="pkg-desc">Agresywne pozycjonowanie ogólnopolskie połączone z kampanią Google Ads.</p>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-check"></i> Kompleksowa strategia SEO na całą Polskę</li>
+                            <li><i class="fa-solid fa-check"></i> Prowadzenie kampanii Ads (Search, Display, Remarketing)</li>
+                            <li><i class="fa-solid fa-check"></i> Audyt techniczny strony i wdrożenie zaleceń SEO</li>
+                            <li><i class="fa-solid fa-check"></i> Tworzenie profesjonalnych treści (Copywriting SEO)</li>
+                            <li><i class="fa-solid fa-check"></i> Zaawansowany Link Building (linki premium)</li>
+                            <li><i class="fa-solid fa-check"></i> Bieżący monitoring pozycji w Google</li>
+                            <li><i class="fa-solid fa-check"></i> Miesięczna analiza i dedykowany opiekun</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#kontakt" class="btn btn-primary pkg-btn">Zapytaj o pakiet</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 4: Opieka Techniczna -->
+                <div class="pricing-category-group" id="support">
+                    <!-- Package: Care Basic -->
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3 class="pkg-name">Opieka Basic</h3>
+                            <div class="pkg-price">od 250 <span>PLN / mc</span></div>
+                            <p class="pkg-desc">Zabezpieczenie i podstawowa opieka nad prawidłowym działaniem strony.</p>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-check"></i> Cotygodniowe kopie zapasowe (backup)</li>
+                            <li><i class="fa-solid fa-check"></i> Aktualizacje WordPress, motywu i wtyczek</li>
+                            <li><i class="fa-solid fa-check"></i> Podstawowy monitoring uptime strony (czy działa)</li>
+                            <li><i class="fa-solid fa-check"></i> Wdrożenie zapory przed podstawowymi wirusami</li>
+                            <li><i class="fa-solid fa-check"></i> Czas reakcji na awarię: do 24 godzin</li>
+                            <li class="disabled"><i class="fa-solid fa-xmark"></i> Prace programistyczne w cenie</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#kontakt" class="btn btn-secondary pkg-btn">Zapytaj o pakiet</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Package: Care Pro -->
+                    <div class="pricing-card recommended">
+                        <div class="recommended-badge">Rekomendowany</div>
+                        <div class="pricing-header">
+                            <h3 class="pkg-name">Opieka Pro</h3>
+                            <div class="pkg-price">od 550 <span>PLN / mc</span></div>
+                            <p class="pkg-desc">Pełne bezpieczeństwo, optymalizacja prędkości i godziny kodera w cenie.</p>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-check"></i> Codzienne kopie zapasowe na zewnętrzny serwer</li>
+                            <li><i class="fa-solid fa-check"></i> Natychmiastowe krytyczne aktualizacje security</li>
+                            <li><i class="fa-solid fa-check"></i> Całodobowy monitoring działania (uptime 24/7)</li>
+                            <li><i class="fa-solid fa-check"></i> Wdrożenie WAF (zapory aplikacji) + Cloudflare CDN</li>
+                            <li><i class="fa-solid fa-check"></i> 3 godziny prac programistycznych w miesiącu gratis</li>
+                            <li><i class="fa-solid fa-check"></i> Czas reakcji na awarię: do 4 godzin (w dni robocze)</li>
+                            <li><i class="fa-solid fa-check"></i> Dedykowany kanał kontaktu (Slack / Telefon)</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#kontakt" class="btn btn-primary pkg-btn">Zapytaj o pakiet</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Sekcja kontaktowa -->
+    <section id="kontakt" class="contact-section">
+        <div class="container contact-wrapper">
+            
+            <div class="contact-info-column reveal">
+                <div class="section-tag">KONTAKT</div>
+                <h2 class="section-title">Porozmawiajmy o Twoim projekcie</h2>
+                <p class="contact-lead-text">Chcesz stworzyć szybką stronę WWW, zwiększyć pozycję w wyszukiwarce lub zabezpieczyć serwis przed atakami? Napisz do nas lub zadzwoń. Odpowiadamy w ciągu 2 godzin.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-detail-item">
+                        <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="detail-content">
+                            <span>Zadzwoń do nas</span>
+                            <a href="tel:+48500600700">+48 500 600 700</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail-item">
+                        <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="detail-content">
+                            <span>Napisz e-mail</span>
+                            <a href="mailto:kontakt@webeffect.pl">kontakt@webeffect.pl</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail-item">
+                        <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="detail-content">
+                            <span>Adres biura</span>
+                            <p>Webeffect, ul. Marszałkowska 111, 00-102 Warszawa</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Styled Tech Map placeholder -->
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span>Interaktywna mapa Warszawa</span>
+                        <p>Webeffect, ul. Marszałkowska 111, Warszawa</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div class="contact-form-column reveal delay-2">
+                <div class="form-container">
+                    <h3>Wyślij szybką wiadomość</h3>
+                    <p>Wypełnij krótki formularz, a nasz doradca skontaktuje się z Tobą w celu bezpłatnej konsultacji.</p>
+                    
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Imię i nazwisko <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" required placeholder="np. Jan Kowalski" aria-required="true">
+                            <span class="error-msg" id="name-error">Wpisz swoje imię i nazwisko</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Numer telefonu</label>
+                            <input type="tel" id="phone" name="phone" placeholder="np. +48 500 600 700">
+                            <span class="error-msg" id="phone-error">Wpisz poprawny numer telefonu</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Adres e-mail <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="np. jan.kowalski@firma.pl" aria-required="true">
+                            <span class="error-msg" id="email-error">Wpisz poprawny adres e-mail</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Wiadomość / Opis projektu <span class="required">*</span></label>
+                            <textarea id="message" name="message" required placeholder="W czym możemy Ci pomóc? Opisz krótko swój projekt..." rows="5" aria-required="true"></textarea>
+                            <span class="error-msg" id="message-error">Wpisz treść wiadomości</span>
+                        </div>
+                        
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="rodo" name="rodo" required aria-required="true">
+                            <label for="rodo">Wyrażam zgodę na przetwarzanie moich danych osobowych w celu kontaktu handlowego zgodnie z polityką prywatności i regulacjami RODO. <span class="required">*</span></label>
+                            <span class="error-msg" id="rodo-error">Musisz zaakceptować zgodę RODO, aby wysłać wiadomość</span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary form-submit-btn">
+                            <span>Wyślij wiadomość</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        
+                        <!-- Form feedback alerts -->
+                        <div class="form-alert success" id="form-success" aria-hidden="true">
+                            <i class="fa-solid fa-circle-check"></i> Wiadomość została wysłana pomyślnie! Skontaktujemy się wkrótce.
+                        </div>
+                        <div class="form-alert error" id="form-general-error" aria-hidden="true">
+                            <i class="fa-solid fa-triangle-exclamation"></i> Proszę poprawić błędy w formularzu przed wysłaniem.
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- 11. Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            
+            <div class="footer-about">
+                <a href="#" class="footer-logo">
+                    <img src="assets/logo/webeffect-logo.webp" alt="Webeffect logo stopka" class="logo-img">
+                </a>
+                <p class="footer-desc">Oferujemy nowoczesne usługi projektowania responsywnych stron internetowych, pozycjonowania (SEO), kampanii Google Ads, brandingu DTP oraz kompleksowej ochrony technicznej i cyberochrony serwisów WWW dla firm.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook Webeffect"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn Webeffect"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram Webeffect"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Szybkie Linki</h4>
+                <ul>
+                    <li><a href="#o-nas">O nas</a></li>
+                    <li><a href="#uslugi">Usługi</a></li>
+                    <li><a href="#dlaczego-my">Dlaczego my</a></li>
+                    <li><a href="#portfolio">Nasze realizacje</a></li>
+                    <li><a href="#cennik">Cennik i pakiety</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-services">
+                <h4>Nasze Usługi</h4>
+                <ul>
+                    <li><a href="#uslugi">Strony internetowe UX/UI</a></li>
+                    <li><a href="#seo">Pozycjonowanie SEO</a></li>
+                    <li><a href="#uslugi">Kampanie Google Ads</a></li>
+                    <li><a href="#cyber-ochrona">Zabezpieczenia i certyfikaty SSL</a></li>
+                    <li><a href="#uslugi">Identyfikacja wizualna</a></li>
+                    <li><a href="#uslugi">Audyty GA4 i optymalizacja</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Dane Kontaktowe</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Webeffect, ul. Marszałkowska 111, 00-102 Warszawa</p>
+                <p><i class="fa-solid fa-phone"></i> Telefon: <a href="tel:+48500600700">+48 500 600 700</a></p>
+                <p><i class="fa-solid fa-envelope"></i> E-mail: <a href="mailto:kontakt@webeffect.pl">kontakt@webeffect.pl</a></p>
+                <p><i class="fa-solid fa-clock"></i> Godziny otwarcia: Pn - Pt: 8:00 - 16:00</p>
+            </div>
+            
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-wrapper">
+                <p>&copy; 2026 Webeffect. Wszelkie prawa zastrzeżone.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Polityka prywatności</a>
+                    <span>|</span>
+                    <a href="#">Regulamin</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
